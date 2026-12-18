@@ -1,0 +1,10 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+python-multipart==0.0.20
+python-dotenv==1.0.1
+web3==7.11.1
+py-solc-x==2.0.3
+qrcode[pil]==8.1
+Pillow==11.2.1
+pytest==8.3.5
+httpx==0.28.1
